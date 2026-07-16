@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(151, 175, 175);
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(169, 201, 228);
+    padding: 20px;
+    border-radius: 5px;
+}
+h1{
+    margin-bottom: 20px;
+}
+input{
+    padding: 5px 10px 5px 10px;
+    outline: none;
+    margin: 5px;
+    width: 100%;
+}
+.btn{
+    outline: none;
+    background-color: rgb(15, 144, 167);
+    border: none;
+    border-radius: 3px;
+    padding: 8px;
+    margin-top: 20px;
+}
+.btn:hover{
+    background-color: rgb(24, 104, 209);
+}
+ul{
+    list-style: none;
+   font-weight: 900;
+    margin-top: 20px;
+}
